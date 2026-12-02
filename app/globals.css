@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0d1612;
+  /* Deep Emerald Night */
+  color: #f4f1ea;
+  /* Soft Warm Ivory / Candlelight */
+  overflow-x: hidden;
+}
+
+/* Luxury Card Panel Effect */
+.luxury-panel {
+  background: rgba(18, 32, 26, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 175, 55, 0.15);
+  /* Soft Brass/Gold Border */
+}
+
+/* Custom Scrollbar to match ambience */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d1612;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c5a85c;
+  border-radius: 10px;
+}
